@@ -1,5 +1,5 @@
 # 💫 About Me:
-👩🏻‍💻 I am a Software Developer and QA Enthusiast<br>💻 I specialize in Mobile and Web Applications<br>⏾ I love coding, but I love sleeping more<br>
+👩🏻‍💻 I am a Software Developer and QA Enthusiast<br>💻 I specialize in Mobile and Web Applications<br>⏾ I love coding, but I love sleeping more<br>💗 "The things I do for love"
 
 
 ## 🌐 Socials:
